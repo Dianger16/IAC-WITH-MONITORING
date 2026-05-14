@@ -1,0 +1,5 @@
+﻿.terraform/
+*.tfstate
+*.tfstate.*
+ec2_key
+ec2_key.pub
