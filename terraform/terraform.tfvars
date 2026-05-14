@@ -5,8 +5,8 @@
 # Find your IP: curl ifconfig.me
 # NEVER commit terraform.tfvars to git (it contains your IP and email)
 
-your_ip     = "103.3.207.135/32"     # replace with: curl ifconfig.me
-alert_email = "dgclg91@gmail.com"    # replace with your email
+your_ip     = "--"     # replace with: curl ifconfig.me
+alert_email = "--"    # replace with your email
 
 
  aws_region          = "us-east-1"
